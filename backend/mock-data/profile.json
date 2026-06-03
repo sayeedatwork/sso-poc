@@ -1,0 +1,7 @@
+{
+  "id": "auth0|123",
+  "name": "John Doe",
+  "email": "john@example.com",
+  "picture": "https://example.com/avatar.jpg",
+  "role": "admin"
+}

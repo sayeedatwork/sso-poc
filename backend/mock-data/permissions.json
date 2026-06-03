@@ -1,0 +1,3 @@
+{
+  "permissions": ["VIEW_DASHBOARD", "VIEW_ADMIN", "MANAGE_USERS"]
+}
